@@ -17,13 +17,13 @@
 | 화면2 목록 | 뒤로가기 ← | 화면1 메인 |
 | 화면3 상세 | 뒤로가기 ← | 화면2 목록 |
 
-![화면 흐름과 Hotspot](figma/화면흐름_Hotspot.png)
+![화면 흐름과 Hotspot](figma/flow_hotspot.png)
 
 ## UI 디자인 이미지 (모바일 9:16, 941×1672)
 
 | 화면1 메인 | 화면2 목록 | 화면3 상세 |
 |---|---|---|
-| ![메인](ui/화면1_메인.png) | ![목록](ui/화면2_목록.png) | ![상세](ui/화면3_상세.png) |
+| ![메인](ui/screen1_main.png) | ![목록](ui/screen2_list.png) | ![상세](ui/screen3_detail.png) |
 
 ## 사용한 도구
 
@@ -43,11 +43,11 @@
 ├── 작업로그.md          # 프롬프트 초안 → 수정 → 최종, 후가공 기록
 ├── 코랩세션리포트.md     # 조원 코랩 세션 후 작성
 ├── ui/
-│   ├── 화면1_메인.png
-│   ├── 화면2_목록.png
-│   └── 화면3_상세.png
+│   ├── screen1_main.png      # 화면1 메인
+│   ├── screen2_list.png      # 화면2 목록
+│   └── screen3_detail.png    # 화면3 상세
 └── figma/
-    └── 화면흐름_Hotspot.png
+    └── flow_hotspot.png      # 화면 흐름 + Hotspot 캡처
 ```
 
-자세한 프롬프트와 수정 과정은 [작업로그.md](작업로그.md)에 있습니다.
+자세한 프롬프트와 수정 과정은 [작업로그.md](./%EC%9E%91%EC%97%85%EB%A1%9C%EA%B7%B8.md)에 있습니다.
