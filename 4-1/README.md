@@ -85,10 +85,11 @@ flowchart LR
 │   ├── screen1_main.png      # 화면1 메인
 │   ├── screen2_list.png      # 화면2 목록
 │   └── screen3_detail.png    # 화면3 상세
-└── figma/
-    ├── flow_hotspot.png                  # 화면 흐름 + Hotspot 캡처 (편집 화면)
-    ├── prototype_access_logged_out.png   # 비로그인 상태 프로토타입 접근 캡처
-    └── prototype_click_test.png          # Hotspot 클릭 테스트 단계별 캡처
+├── figma/
+│   ├── flow_hotspot.png                  # 화면 흐름 + Hotspot 캡처 (편집 화면)
+│   ├── prototype_access_logged_out.png   # 비로그인 상태 프로토타입 접근 캡처
+│   └── prototype_click_test.png          # Hotspot 클릭 테스트 단계별 캡처
+└── backup/                               # 버전별 원본 15장 (메인·목록 v1~v3, 상세 v1~v4, 후가공 전후, 작업로그 버전과 같은 이름)
 ```
 
 자세한 프롬프트와 수정 과정은 [작업로그.md](./%EC%9E%91%EC%97%85%EB%A1%9C%EA%B7%B8.md)에 있습니다.
